@@ -1,7 +1,7 @@
 # Lab 02
 
 ## Overview
-Practical evidence for Networking Fundamentals Lab 01.
+Practical evidence for Networking Fundamentals Lab 02.
 
 ## Contents
 - Screenshots
