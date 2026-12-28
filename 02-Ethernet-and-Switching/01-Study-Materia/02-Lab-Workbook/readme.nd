@@ -1,1 +1,59 @@
+# Practical Lab Workbook – Ethernet & Switching
 
+## Overview
+
+This folder contains the integrated practical lab workbook for Networking Fundamentals – Module 02: Ethernet & Switching.
+
+The lab uses Cisco Packet Tracer to build a multi-switch network topology and progressively configure, test, inspect, and secure Layer 2 communication.
+
+## Lab Environment
+
+- Cisco Packet Tracer
+- Three Cisco 2960 switches
+- One router
+- Three PCs
+- Wireshark (optional packet inspection)
+
+## Practical Topics
+
+1. Network Topology Design
+2. Basic Switch Configuration
+3. VLAN Creation and Access Port Configuration
+4. Ethernet Frame and MAC Address Learning
+5. 802.1Q Trunk Configuration
+6. LACP EtherChannel
+7. Inter-VLAN Routing (Router-on-a-Stick)
+8. Spanning Tree Protocol (STP)
+9. Switch Port Security
+10. Packet Inspection with Wireshark
+11. Layer 2 Security Review
+12. Network Troubleshooting and Configuration Audit
+
+## Lab Objectives
+
+- Build a multi-switch network topology.
+- Configure and verify VLANs and trunk links.
+- Understand MAC address learning and frame forwarding.
+- Configure inter-VLAN routing.
+- Verify STP loop prevention.
+- Configure and verify LACP EtherChannel.
+- Apply basic switch port security.
+- Inspect packets and document practical findings.
+
+## Lab Resource
+
+**File:** `Module_2_Integrated_Ethernet_Switching_Lab.pdf`
+
+**Format:** PDF
+
+**Pages:** 10
+
+## Evidence and Documentation
+
+Practical screenshots and the completed lab report are maintained separately in:
+
+`03-Lab-Evidence/`
+
+## Status
+
+Practical workbook uploaded. Lab execution and evidence are documented separately.
